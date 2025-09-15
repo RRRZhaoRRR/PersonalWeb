@@ -1,0 +1,31 @@
+{
+  "name": "raymond-zhao-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Raymond R. Zhao - AI & Embedded Systems Engineer",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000",
+    "dev": "npx live-server --port=3000",
+    "build": "echo 'No build process needed for static site'",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "portfolio",
+    "website",
+    "ai",
+    "embedded-systems",
+    "engineer",
+    "personal"
+  ],
+  "author": "Raymond R. Zhao",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "."
+  },
+  "homepage": "."
+}
